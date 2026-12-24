@@ -9,7 +9,7 @@ import java.util.concurrent.BlockingQueue;
 public class ConnectionPool {
     private static final String URL = "jdbc:mysql://localhost:3306/school_db";
     private static final String USER = "root";
-    private static final String PASSWORD = "thkv!135";
+    private static final String PASSWORD = System.getenv("DB_PASSWORD");
     private static final int SIZE = 5;
 
     private static ConnectionPool instance;
